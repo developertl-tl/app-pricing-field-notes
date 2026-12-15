@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://developertl-tl.github.io/app-pricing-field-notes/sitemap.xml
